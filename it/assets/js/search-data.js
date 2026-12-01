@@ -162,6 +162,11 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/it/books/it/vita_meravigliosa/";
+            },},{id: "books-the-weaver-39-s-knot",
+          title: 'The Weaver&amp;#39;s knot',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/weavers_knot/";
             },},{id: "news-il-mio-articolo-accademico-the-role-of-proximity-coworking-spaces-in-the-post-pandemic-platform-urbanism-è-stato-pubblicato-su-polity-and-space-leggi-il-pre-print-qui",
           title: 'Il mio articolo accademico The role of proximity coworking spaces in the post-pandemic...',
           description: "",
