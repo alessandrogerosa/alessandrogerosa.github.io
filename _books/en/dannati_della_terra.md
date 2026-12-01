@@ -14,6 +14,6 @@ finished:
 released: 1966
 stars:
 goodreads_review:
-status: reading
+status: finished
 ---
 
