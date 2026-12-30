@@ -167,6 +167,66 @@ ninja.data = [{
           description: "",
           section: "",handler: () => {
               window.location.href = "/it/books/it/weavers_knot/";
+            },},{id: "books-germinal",
+          title: 'Germinal',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/germinal/";
+            },},{id: "books-il-grande-imperatore-e-i-suoi-automi",
+          title: 'Il Grande Imperatore e i suoi automi',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/grande_imperatore/";
+            },},{id: "books-granta-112-pakistan",
+          title: 'Granta 112 Pakistan',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/granta/";
+            },},{id: "books-the-grass-is-singing",
+          title: 'The grass is singing',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/grass_is_singing/";
+            },},{id: "books-la-pythie-vous-parle",
+          title: 'La pythie vous parle',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/la_pythie/";
+            },},{id: "books-le-manifeste-des-343",
+          title: 'Le Manifeste des 343',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/le_manifeste/";
+            },},{id: "books-paesismo",
+          title: 'Paesismo',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/paesismo/";
+            },},{id: "books-perfection",
+          title: 'Perfection',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/perfection/";
+            },},{id: "books-racconti-africani",
+          title: 'Racconti Africani',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/racconti_africani/";
+            },},{id: "books-come-rubare-un-magnus",
+          title: 'Come rubare un Magnus',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/rubare_un_magnus/";
+            },},{id: "books-una-terra-popolata",
+          title: 'Una Terra Popolata',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/una_terra_popolata/";
+            },},{id: "books-wide-sargasso-sea",
+          title: 'Wide Sargasso Sea',
+          description: "",
+          section: "",handler: () => {
+              window.location.href = "/it/books/it/wide_sargasso/";
             },},{id: "news-il-mio-articolo-accademico-the-role-of-proximity-coworking-spaces-in-the-post-pandemic-platform-urbanism-è-stato-pubblicato-su-polity-and-space-leggi-il-pre-print-qui",
           title: 'Il mio articolo accademico The role of proximity coworking spaces in the post-pandemic...',
           description: "",
